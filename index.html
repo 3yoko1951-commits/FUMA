@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ふうま公式サイト | FUMA Official</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ナビゲーションバー -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🎮 FUMA Official</div>
+            <ul class="nav-links">
+                <li><a href="#home">ホーム</a></li>
+                <li><a href="#about">プロフィール</a></li>
+                <li><a href="#videos">動画</a></li>
+                <li><a href="#contact">お問い合わせ</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ヒーローセクション -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>ふうまチャンネルへようこそ！</h1>
+            <p>楽しいゲーム動画とチャレンジ企画満載！</p>
+            <button class="cta-button" onclick="scrollToContact()">メッセージを送る</button>
+        </div>
+    </section>
+
+    <!-- プロフィールセクション -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>プロフィール</h2>
+            <div class="profile-card">
+                <div class="profile-avatar">🎮</div>
+                <div class="profile-info">
+                    <h3>ふうま (FUMA)</h3>
+                    <p>ゲーム大好きなクリエイター！マリオやスーパーファミコンが好きです。</p>
+                    <p>毎週楽しい動画をアップロード中！</p>
+                    <a href="https://www.youtube.com/@%E3%81%B5%E3%81%86%E3%81%BE%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%ABFUMA" target="_blank" class="youtube-link">YouTubeチャンネル</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 動画セクション -->
+    <section id="videos" class="videos">
+        <div class="container">
+            <h2>最新動画</h2>
+            <div class="video-grid">
+                <div class="video-card">
+                    <div class="video-placeholder">🎬</div>
+                    <h3>最新動画</h3>
+                    <p>YouTubeチャンネルをチェック！</p>
+                </div>
+                <div class="video-card">
+                    <div class="video-placeholder">🎮</div>
+                    <h3>ゲームチャレンジ</h3>
+                    <p>難しいステージに挑戦！</p>
+                </div>
+                <div class="video-card">
+                    <div class="video-placeholder">🌟</div>
+                    <h3>企画動画</h3>
+                    <p>面白い企画が盛りだくさん</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- チャット/お問い合わせセクション -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>メッセージを送る</h2>
+            <p class="contact-description">ふうまさんへメッセージを送信できます。Discordで通知されます！</p>
+            <form class="contact-form" id="messageForm">
+                <div class="form-group">
+                    <label for="name">名前</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">メールアドレス</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">メッセージ</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-button">送信</button>
+            </form>
+            <div id="successMessage" class="success-message" style="display: none;">
+                ✅ メッセージが送信されました！ふうまさんがDiscordで受け取ります。
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <p>&copy; 2026 FUMA Official. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
